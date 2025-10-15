@@ -1,0 +1,4 @@
+id,question,answer,category,source_url
+1,¿Cómo ingreso al correo corporativo?,Usa tu usuario @empresa y la clave temporal enviada por TI. Cambia la clave al primer ingreso.,accesos,https://intranet/accesos
+2,¿Cuáles son los cursos obligatorios de inducción?,"Debes completar Ética, Seguridad y Protección de Datos en la plataforma LMS.",formación,https://lms/induccion
+3,¿Cuándo se paga la nómina?,La nómina se paga el último día hábil de cada quincena. Ver calendario en Intranet.,nómina,https://intranet/nomina
